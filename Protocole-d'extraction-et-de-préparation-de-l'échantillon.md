@@ -1,9 +1,8 @@
 # Protocole d’extraction et de préparation de l’échantillon de cerveau murin
-## Projet final en GBM – P5OCT
-## Hiver 2022
+## Projet final en GBM – P5OCT (Hiver 2022
 ![image](https://user-images.githubusercontent.com/47453818/153762881-114bef7e-c810-45d7-83a0-21b61a7de4e6.png)
 
-### Matériel : 
+### Matériel
 - Échantillon de cerveau murin conservé dans le PFA
 - Punch à biopsie (1mm de diamètre intérieur)
 - Kit de pinces à manipulation 
@@ -18,7 +17,7 @@
 - Papier brun
 - Gants de latex
 
-### Protocole :
+### Protocole
   1) Désinfecter la surface de travail avec du papier brun et le désinfectant de surface.
   2) Dans un bécher de 50mL, remplir environ 30mL d’eau distillée. 
   3) Visser l’aiguille plate 14G sur la seringue en plastique.
@@ -40,5 +39,7 @@ dans le punch à biopsie.
 s’assurant de ne pas y insérer de bulles d’air.
   14) Avec le dos de l’aiguille à couture, pousser l’échantillon avec le milieu du microcapillaire 
 pour le préparer pour le système mécanique.
+
+### Document détaillé (avec photos)
 [ProtocoleExtractionPrepEchantillon.pdf](https://github.com/PaulBautin/optical-coherence-refraction-tomography/files/8056055/ProtocoleExtractionPrepEchantillon.pdf)
 
