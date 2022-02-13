@@ -1,5 +1,5 @@
 # Protocole d’extraction et de préparation de l’échantillon de cerveau murin
-## Projet final en GBM – P5OCT (Hiver 2022
+## Projet final en GBM – P5OCT (Hiver 2022)
 ![image](https://user-images.githubusercontent.com/47453818/153762881-114bef7e-c810-45d7-83a0-21b61a7de4e6.png)
 
 ### Matériel
