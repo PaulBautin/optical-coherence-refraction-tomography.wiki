@@ -1,0 +1,1 @@
+Les instructions pour faire tourner le moteur thorlab avec une librairie python ce trouve dans cette documentation: [ici](https://github.com/qpit/thorlabs_apt)
