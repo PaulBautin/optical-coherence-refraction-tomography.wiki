@@ -18,26 +18,22 @@
 
 ## Protocole
   1) Désinfecter la surface de travail avec du papier brun et le désinfectant de surface.
-  2) Dans un bécher de 50mL, remplir environ 30mL d’eau distillée. 
-  3) Visser l’aiguille plate 14G sur la seringue en plastique.
-  4) Remplir 5 à 10mL d’eau distillée dans la seringue.
-  5) Aligner l’aiguille 14G et le microcapillaire.
-  6) À l’horizontal, remplir le microcapillaire d’eau et bloquer une extrémité avec son doigt.
-  7) À l’extrémité libre, insérer un bouchon de gommette pour sceller le bout du capillaire (Il 
-peut être souhaitable de retirer un gant ici car la gommette colle au gant).
-  8) Avec les pinces, enfoncer le bouchon de gommette pour que le ménisque de l’eau soit bien 
-au bout du microcapillaire.
+  2) Former de 5 à 6 sphères de gommette d’environ 0,5 cm de diamètre avec les doigts.
+  3) Dans un bécher de 50 mL, remplir environ 30 mL d’eau distillée. 
+  4) Visser l’aiguille plate 14G sur la seringue en plastique.
+  5) Remplir 5 à 10 mL d’eau distillée dans la seringue.
+  6) Aligner l’aiguille 14G et le microcapillaire.
+  7) En positionnant le microcapillaire à l’horizontal, remplir ce dernier d’eau avec la seringue et bloquer une extrémité avec son doigt.
+  8) À l’extrémité libre, insérer les sphères de gommette préparées à l’étape 2 jusqu’à obtenir un bouchon d’environ 1 cm de longueur à l’intérieur du capillaire pour sceller le bout du capillaire (Il peut être souhaitable de retirer un gant ici car la gommette colle au gant).
+  9) Avec les pinces ESD-12, enfoncer le bouchon de gommette pour que le ménisque de l’eau soit bien à l’extrémité opposée du bouchon de gommette du microcapillaire.
+
 ### Sous la hotte :
-  9) Désinfecter la surface de travail.
-  10) À l’aide des pinces, saisir doucement la tranche de cerveau murin et déposer sur le bécher 
-de 250mL à l’envers.
-  11) Prélever l’échantillon dans la bonne zone à l’aide du punch à biopsie de 1mm.
-  12) Soulever le cerveau à l’aide des pinces pour s’assurer que l’échantillon est bien en place 
-dans le punch à biopsie.
-  13) Insérer délicatement l’échantillon dans l’extrémité ouverte du microcapillaire, en 
-s’assurant de ne pas y insérer de bulles d’air.
-  14) Avec le dos de l’aiguille à couture, pousser l’échantillon avec le milieu du microcapillaire 
-pour le préparer pour le système mécanique.
+  10) Désinfecter la surface de travail.
+  11) À l’aide des pinces plates, saisir doucement la tranche de cerveau murin et déposer sur le bécher de 250 mL à l’envers.
+  12) Prélever l’échantillon dans la zone déterminée au préalable par l’expérimentateur à l’aide du punch à biopsie de 1 mm.
+  13) Soulever le cerveau à l’aide des pinces plates pour s’assurer que l’échantillon est bien en place dans le punch à biopsie.
+  14) Insérer délicatement l’échantillon dans l’extrémité ouverte du microcapillaire, en s’assurant de ne pas y insérer de bulles d’air.
+  15) Avec le dos de l’aiguille à couture, pousser l’échantillon jusqu’au milieu du microcapillaire pour le préparer pour le système mécanique.
 
 ## Document détaillé (avec photos)
 [ProtocoleExtractionPrepEchantillon.pdf](https://github.com/PaulBautin/optical-coherence-refraction-tomography/files/8056055/ProtocoleExtractionPrepEchantillon.pdf)
