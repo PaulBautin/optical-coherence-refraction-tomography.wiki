@@ -36,5 +36,5 @@
   15) Avec le dos de l’aiguille à couture, pousser l’échantillon jusqu’au milieu du microcapillaire pour le préparer pour le système mécanique.
 
 ## Document détaillé (avec photos)
-[ProtocoleExtractionPrepEchantillon.pdf](https://github.com/PaulBautin/optical-coherence-refraction-tomography/files/8056055/ProtocoleExtractionPrepEchantillon.pdf)
+[ProtocoleExtractionPrepEchantillon.pdf](https://github.com/PaulBautin/optical-coherence-refraction-tomography/files/8218078/ProtocoleExtractionPrepEchantillon.pdf)
 
