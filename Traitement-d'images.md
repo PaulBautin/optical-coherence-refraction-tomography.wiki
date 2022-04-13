@@ -22,13 +22,13 @@ _1. _
 ## 5.3 La variable globale enregistrée doit maintenant être transférée sur un ordinateur de calcul très puissant ayant une grande mémoire vive, car l’algorithme OCRT demande au moins 48G de mémoire vive.
 Si elle est transférée sur l’ordinateur de calcul au Prof. Frédéric Lesage, alors voici deux 
 exemples pour transférer les données : 
-// scp -r /Users/arnaudheroux/Desktop/GBM8970/test/data_cerveau2.mat 
-// _octtomo@132.207.157.58:optical-coherence-refraction-tomography/data_
-// scp -r /Users/arnaudheroux/Desktop/GBM8970/test/data_billes.mat 
-// _octtomo@132.207.157.58:opticalcoherence-refraction-tomography/data_
+scp -r /Users/arnaudheroux/Desktop/GBM8970/test/data_cerveau2.mat 
+_octtomo@132.207.157.58:optical-coherence-refraction-tomography/data_
+scp -r /Users/arnaudheroux/Desktop/GBM8970/test/data_billes.mat 
+_octtomo@132.207.157.58:opticalcoherence-refraction-tomography/data_
 En utilisant bien sûr le chemin local des images, puis le chemin désiré sur le compte créé sur l’ordinateur à distance.
 Le chemin inverse, soit transférer des données de l’ordinateur vers le réseau local, s’effectue semblablement : 
-// scp octtomo@132.207.157.58:/home/octtomo/optical-coherence-refraction-tomography/tranche.npy
+scp octtomo@132.207.157.58:/home/octtomo/optical-coherence-refraction-tomography/tranche.npy
 /Users/arnaudheroux/Desktop/GBM8970/test/
 # 6. Reconstruction tomographique OCRT
 Une fois les données importées sur un ordinateur de calcul, on peut lancer le code de 
