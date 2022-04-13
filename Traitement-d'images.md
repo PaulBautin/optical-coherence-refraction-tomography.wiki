@@ -1,14 +1,17 @@
 # 1. Importations des images volumiques
 ## 1.1 Dans la cellule « Importation des images », remplacer le chemin d’accès vers le fichier contenant les images.
 # 2. Rotation des images
-## 2.1 Exécuter la cellule Rotation des tranches. Cette exécution a pour but de corriger les erreurs d’angle commises lors de l’acquisition des images. Elle permet de corriger l’axe optique de balayage du système OCT, car physiquement, il n’y a pas de marqueurs physiques qui s’assurent d’un balayage perpendiculaire au capillaire.
+## 2.1 Exécuter la cellule Rotation des tranches. 
+Cette exécution a pour but de corriger les erreurs d’angle commises lors de l’acquisition des images. Elle permet de corriger l’axe optique de balayage du système OCT, car physiquement, il n’y a pas de marqueurs physiques qui s’assurent d’un balayage perpendiculaire au capillaire.
 
 # 3. Moyennage des tranches
-## 3.1 Exécuter la cellule Moyennage des tranches. Cette exécution a pour but de calculer la moyenne d’intensité de 5 images. Ce calcul permet de réduire le bruit présent dans l’image et d’augmenter le signal des billes présentes. Étant donné que le mandrin oscille légèrement lors des rotations et que la stabilité du système n’est pas parfaite, alors la moyenne de 5 tranches permet de corriger l’incertitude dans l’oscillation, et de s’assurer d’augmenter le degré de corrélation entre chacune des tranches de chaque angle.
+## 3.1 Exécuter la cellule Moyennage des tranches. 
+Cette exécution a pour but de calculer la moyenne d’intensité de 5 images. Ce calcul permet de réduire le bruit présent dans l’image et d’augmenter le signal des billes présentes. Étant donné que le mandrin oscille légèrement lors des rotations et que la stabilité du système n’est pas parfaite, alors la moyenne de 5 tranches permet de corriger l’incertitude dans l’oscillation, et de s’assurer d’augmenter le degré de corrélation entre chacune des tranches de chaque angle.
 
 # 4. Translation et mise à l’échelle des images pour centrer le capillaire et le transformer d’une ellipse vers une forme circulaire.
 Dans le fichier nommé selection_manuelle_coords.py :
-## 4.1 Exécuter le script, puis les images défileront une après l’autre. Il faut sélectionner les points dans l’ordre suivant : Haut, bas, gauche, droite, puis on ferme la fenêtre à chaque image. Une fois le processus complété, vérifier que la mention saving is done est indiqué dans le terminal. 
+## 4.1 Exécuter le script, puis les images défileront une après l’autre. 
+Il faut sélectionner les points dans l’ordre suivant : Haut, bas, gauche, droite, puis on ferme la fenêtre à chaque image. Une fois le processus complété, vérifier que la mention saving is done est indiqué dans le terminal. 
 ## 4.2 De retour dans le script principal (notebook), exécuter la cellule Recalage des images, qui utilisera les coordonnées obtenues précédemment. 
 
 # 5. Conversion des images pour la reconstruction tomographique
@@ -21,15 +24,22 @@ _1. _
 
 ## 5.3 La variable globale enregistrée doit maintenant être transférée sur un ordinateur de calcul très puissant ayant une grande mémoire vive, car l’algorithme OCRT demande au moins 48G de mémoire vive.
 Si elle est transférée sur l’ordinateur de calcul au Prof. Frédéric Lesage, alors voici deux 
-exemples pour transférer les données : 
+exemples pour transférer les données :
+ 
 scp -r /Users/arnaudheroux/Desktop/GBM8970/test/data_cerveau2.mat 
+
 _octtomo@132.207.157.58:optical-coherence-refraction-tomography/data_
+
 scp -r /Users/arnaudheroux/Desktop/GBM8970/test/data_billes.mat 
+
 _octtomo@132.207.157.58:opticalcoherence-refraction-tomography/data_
+
 En utilisant bien sûr le chemin local des images, puis le chemin désiré sur le compte créé sur l’ordinateur à distance.
 Le chemin inverse, soit transférer des données de l’ordinateur vers le réseau local, s’effectue semblablement : 
+
 scp octtomo@132.207.157.58:/home/octtomo/optical-coherence-refraction-tomography/tranche.npy
 /Users/arnaudheroux/Desktop/GBM8970/test/
+
 # 6. Reconstruction tomographique OCRT
 Une fois les données importées sur un ordinateur de calcul, on peut lancer le code de 
 reconstruction tomographique qui se divise en deux, soit un script Jupyter Notebook qui sert à 
